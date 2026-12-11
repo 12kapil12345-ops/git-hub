@@ -1,0 +1,62 @@
+<html>
+<head>
+<title>HTML FORM</title>
+</head>
+<body>
+    <form autocomplete="off">
+        <label for="name">Enter your name:
+            
+            <br>
+        </label>
+        <hr>
+
+        <label>Enter your email:
+            <input type="email" required placeholder=" Email is mandataroy">
+        </label>
+        <br>
+        <hr>
+
+        <label for="age">Enter your age:
+            <input id="age" type="number" min='2' max='100' placeholder="Enter your age">
+        </label>
+        <br>
+        <hr>
+
+        <!-- placeholder is temproary input self closing, label permanent,for is used to pass adress of id,wrapping in label is second way,name="Uname" value="abc"USED TO TELL WHAT THE FIELD ABOUT IS, radio is used to select one from multiple option,CHECKBOX is used to select multiple option,SELECTke andar OPTION me hum sarai country me sa ek select karne ka liya use,	SELECTED IS USED TO SHOW BY DEFALUT,disabled use to disable thing andREQUIRED make we have to fill or form not submitted
+         --!>
+
+        <label>Upload your resume:
+            <input type="file">
+        </label>
+        <br>
+
+        <input type="radio" id="1" name="Gender" value="male">
+        <label for="1">male</label>
+        <input type="radio" id="2" name="Gender" value="female">
+        <label for="2">female</label>
+        <input type="radio" id="3" name="Gender" value="Others">
+        <label for="3">others</label>
+        <br>
+
+        <input type="checkbox" id="5" name="hobbies" value="psychology">
+        <label for="5">HB1</label>
+        <input type="checkbox" id="6" name="hobbies" value="cogonitive science">
+        <label for="6">HB2</label>
+        <br>
+
+        <select name="country" >
+            <option value="" selected disabled> select country</option>
+            <option value="INDIA">INDIA</option>
+            <option value="RUSSIA">RUSSIA</option>
+            <option value="CHINA">CHINA</option>
+        </select>
+         <textarea name="blog" rows="7" cols="50"> post your blog here</textarea> 
+
+        <br>
+
+        <input type="submit" value="submit">
+        <input type="reset" value="refersh">
+        <button type="submit">🪄</button>
+    </form>
+</body>
+</html>
